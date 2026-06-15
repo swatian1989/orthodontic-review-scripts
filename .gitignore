@@ -1,0 +1,11 @@
+# Exclude all non-script files
+*.docx
+*.png
+*.pdf
+*.txt
+*.csv
+*.xlsx
+*.zip
+__pycache__/
+.Rhistory
+.RData
